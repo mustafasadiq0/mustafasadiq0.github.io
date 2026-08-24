@@ -1,0 +1,1230 @@
+{
+  "meta": {
+    "updated_at": "2026-08-24 08:31:16 GMT+3",
+    "currency": "USD",
+    "scope": "مؤشرات عالمية واتجاهات أمريكية مرجعية",
+    "methodology": "الرواتب تقريبية للولايات المتحدة. أعداد الوظائف والنمو الرسميان يظهران فقط عندما يتوفر تصنيف حكومي مباشر؛ أما المسميات المتخصصة فتستخدم مؤشرات اتجاهية وأقرب تصنيف مهني. أمثلة الشركات تمثل جهات توظف هذا النوع من المهارات وليست إعلاناً عن شاغر حالي."
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "PwC 2026 Global AI Jobs Barometer",
+      "url": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
+      "note": "اتجاهات الإنتاجية والأجور وتحول المهارات والتوظيف المرتبط بالذكاء الاصطناعي."
+    },
+    {
+      "id": 2,
+      "title": "World Economic Forum — Future of Jobs Report 2025",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+      "note": "المهارات الأسرع نمواً عالمياً، ومنها الذكاء الاصطناعي والبيانات والأمن السيبراني."
+    },
+    {
+      "id": 3,
+      "title": "U.S. BLS — Data Scientists",
+      "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+      "note": "الأجر والوظائف والنمو والفتحات السنوية لتصنيف علماء البيانات."
+    },
+    {
+      "id": 4,
+      "title": "U.S. BLS — Computer and Information Research Scientists",
+      "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+      "note": "أقرب تصنيف رسمي للبحث الحاسوبي."
+    },
+    {
+      "id": 5,
+      "title": "Python Documentation",
+      "url": "https://docs.python.org/3/",
+      "note": "المرجع الرسمي للغة Python."
+    },
+    {
+      "id": 6,
+      "title": "PyTorch Documentation",
+      "url": "https://docs.pytorch.org/docs/stable/",
+      "note": "المرجع الرسمي لإطار التعلم العميق."
+    },
+    {
+      "id": 7,
+      "title": "Hugging Face Transformers Documentation",
+      "url": "https://huggingface.co/docs/transformers/",
+      "note": "أدوات النماذج التوليدية والمحولات."
+    },
+    {
+      "id": 8,
+      "title": "Kubernetes Documentation",
+      "url": "https://kubernetes.io/docs/",
+      "note": "التشغيل والتوسع للخدمات والنماذج."
+    },
+    {
+      "id": 9,
+      "title": "MLflow Documentation",
+      "url": "https://mlflow.org/docs/latest/",
+      "note": "التجارب والتتبع والنشر ومراقبة دورة حياة النماذج."
+    }
+  ],
+  "categories": [
+    "البحث والتطوير",
+    "البيانات والتحليل",
+    "الأنظمة والروبوتات",
+    "الإشراف والاستراتيجية",
+    "التقاطع القطاعي",
+    "البنية التحتية والطرفية",
+    "الذكاء التوليدي والوسائط"
+  ],
+  "roles": [
+    {
+      "key": "AI Research Scientist",
+      "title_ar": "باحث الذكاء الاصطناعي",
+      "category": "البحث والتطوير",
+      "slug": "ai_research_scientist",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور باحث الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "PyTorch 2.x",
+        "JAX",
+        "Hugging Face Transformers",
+        "NumPy / SciPy",
+        "Weights & Biases",
+        "GPU/HPC"
+      ],
+      "market": {
+        "salary_range_usd": "$120,000 - $200,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, significant growth",
+        "openings_note": "أقرب تصنيف رسمي أمريكي للبحث الحاسوبي؛ ليس حصراً لوظائف AI Research Scientist.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Microsoft",
+          "IBM",
+          "Amazon",
+          "NVIDIA",
+          "DeepMind",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "official_proxy": "BLS Computer and Information Research Scientists",
+        "official_jobs_2024": "40,300",
+        "official_openings_annual": "3,200",
+        "official_growth": "20% (2024–2034)",
+        "official_median_pay": "$140,910 (2024)"
+      }
+    },
+    {
+      "key": "Machine Learning Engineer",
+      "title_ar": "مهندس تعلم الآلة",
+      "category": "البحث والتطوير",
+      "slug": "machine_learning_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس تعلم الآلة، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "PyTorch 2.x",
+        "JAX",
+        "Hugging Face Transformers",
+        "NumPy / SciPy",
+        "Weights & Biases",
+        "GPU/HPC"
+      ],
+      "market": {
+        "salary_range_usd": "$130,000 - $180,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Very high demand, rapid growth (e.g., 40% by 2027)",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "Apple",
+          "Netflix",
+          "NVIDIA",
+          "IBM",
+          "OpenAI",
+          "Anthropic"
+        ]
+      }
+    },
+    {
+      "key": "Deep Learning Engineer",
+      "title_ar": "مهندس التعلم العميق",
+      "category": "البحث والتطوير",
+      "slug": "deep_learning_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس التعلم العميق، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "PyTorch 2.x",
+        "JAX",
+        "Hugging Face Transformers",
+        "NumPy / SciPy",
+        "Weights & Biases",
+        "GPU/HPC"
+      ],
+      "market": {
+        "salary_range_usd": "$140,000 - $220,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Extremely high demand, rapid growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "NVIDIA",
+          "DeepMind",
+          "OpenAI",
+          "Anthropic",
+          "Microsoft",
+          "Amazon"
+        ]
+      }
+    },
+    {
+      "key": "Computer Vision Engineer",
+      "title_ar": "مهندس الرؤية الحاسوبية",
+      "category": "البحث والتطوير",
+      "slug": "computer_vision_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس الرؤية الحاسوبية، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "PyTorch 2.x",
+        "JAX",
+        "Hugging Face Transformers",
+        "NumPy / SciPy",
+        "Weights & Biases",
+        "GPU/HPC"
+      ],
+      "market": {
+        "salary_range_usd": "$120,000 - $190,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Apple",
+          "Microsoft",
+          "NVIDIA",
+          "Tesla",
+          "Waymo",
+          "Intel"
+        ]
+      }
+    },
+    {
+      "key": "NLP Engineer",
+      "title_ar": "مهندس معالجة اللغة الطبيعية",
+      "category": "البحث والتطوير",
+      "slug": "nlp_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس معالجة اللغة الطبيعية، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "PyTorch 2.x",
+        "JAX",
+        "Hugging Face Transformers",
+        "NumPy / SciPy",
+        "Weights & Biases",
+        "GPU/HPC"
+      ],
+      "market": {
+        "salary_range_usd": "$125,000 - $195,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "OpenAI",
+          "Anthropic",
+          "Salesforce"
+        ]
+      }
+    },
+    {
+      "key": "Reinforcement Learning Engineer",
+      "title_ar": "مهندس التعلم المعزز",
+      "category": "البحث والتطوير",
+      "slug": "reinforcement_learning_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس التعلم المعزز، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "PyTorch 2.x",
+        "JAX",
+        "Hugging Face Transformers",
+        "NumPy / SciPy",
+        "Weights & Biases",
+        "GPU/HPC"
+      ],
+      "market": {
+        "salary_range_usd": "$135,000 - $210,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, specialized field",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "DeepMind",
+          "OpenAI",
+          "Google",
+          "Meta",
+          "Tesla",
+          "NVIDIA"
+        ]
+      }
+    },
+    {
+      "key": "AI Algorithm Engineer",
+      "title_ar": "مهندس خوارزميات الذكاء الاصطناعي",
+      "category": "البحث والتطوير",
+      "slug": "ai_algorithm_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس خوارزميات الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "PyTorch 2.x",
+        "JAX",
+        "Hugging Face Transformers",
+        "NumPy / SciPy",
+        "Weights & Biases",
+        "GPU/HPC"
+      ],
+      "market": {
+        "salary_range_usd": "$120,000 - $190,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, steady growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Microsoft",
+          "IBM",
+          "Amazon",
+          "NVIDIA",
+          "Qualcomm"
+        ]
+      }
+    },
+    {
+      "key": "Data Scientist",
+      "title_ar": "عالم البيانات",
+      "category": "البيانات والتحليل",
+      "slug": "data_scientist",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور عالم البيانات، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "SQL",
+        "dbt",
+        "Apache Spark",
+        "Airflow",
+        "MLflow",
+        "DuckDB / Polars"
+      ],
+      "market": {
+        "salary_range_usd": "$110,000 - $170,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Very high demand, rapid growth (e.g., 35% by 2032)",
+        "openings_note": "بيانات رسمية أمريكية مباشرة لتصنيف Data Scientists.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Netflix",
+          "Spotify",
+          "LinkedIn"
+        ],
+        "official_proxy": "BLS Data Scientists",
+        "official_jobs_2024": "245,900",
+        "official_openings_annual": "23,400",
+        "official_growth": "34% (2024–2034)",
+        "official_median_pay": "$112,590 (2024)"
+      }
+    },
+    {
+      "key": "Data Engineer",
+      "title_ar": "مهندس البيانات",
+      "category": "البيانات والتحليل",
+      "slug": "data_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس البيانات، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "SQL",
+        "dbt",
+        "Apache Spark",
+        "Airflow",
+        "MLflow",
+        "DuckDB / Polars"
+      ],
+      "market": {
+        "salary_range_usd": "$115,000 - $175,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Very high demand, rapid growth (e.g., 38% by 2032)",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Netflix",
+          "Spotify",
+          "LinkedIn"
+        ]
+      }
+    },
+    {
+      "key": "Big Data Engineer",
+      "title_ar": "مهندس البيانات الضخمة",
+      "category": "البيانات والتحليل",
+      "slug": "big_data_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس البيانات الضخمة، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "SQL",
+        "dbt",
+        "Apache Spark",
+        "Airflow",
+        "MLflow",
+        "DuckDB / Polars"
+      ],
+      "market": {
+        "salary_range_usd": "$120,000 - $180,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Cloudera",
+          "Hortonworks"
+        ]
+      }
+    },
+    {
+      "key": "ML Ops Engineer",
+      "title_ar": "مهندس عمليات تعلم الآلة",
+      "category": "البيانات والتحليل",
+      "slug": "ml_ops_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس عمليات تعلم الآلة، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "SQL",
+        "dbt",
+        "Apache Spark",
+        "Airflow",
+        "MLflow",
+        "DuckDB / Polars"
+      ],
+      "market": {
+        "salary_range_usd": "$130,000 - $200,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Extremely high demand, rapid growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Netflix",
+          "Spotify",
+          "LinkedIn"
+        ]
+      }
+    },
+    {
+      "key": "AI Data Annotator / Trainer",
+      "title_ar": "مدرب/موثّق بيانات الذكاء الاصطناعي",
+      "category": "البيانات والتحليل",
+      "slug": "ai_data_annotator_trainer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مدرب/موثّق بيانات الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "SQL",
+        "dbt",
+        "Apache Spark",
+        "Airflow",
+        "MLflow",
+        "DuckDB / Polars"
+      ],
+      "market": {
+        "salary_range_usd": "$40,000 - $70,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, entry-level friendly",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Scale AI",
+          "Appen",
+          "Remotasks",
+          "Google",
+          "Amazon"
+        ]
+      }
+    },
+    {
+      "key": "AI Product Analyst",
+      "title_ar": "محلل منتجات الذكاء الاصطناعي",
+      "category": "البيانات والتحليل",
+      "slug": "ai_product_analyst",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور محلل منتجات الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "SQL",
+        "dbt",
+        "Apache Spark",
+        "Airflow",
+        "MLflow",
+        "DuckDB / Polars"
+      ],
+      "market": {
+        "salary_range_usd": "$90,000 - $150,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Salesforce"
+        ]
+      }
+    },
+    {
+      "key": "Behavioral Data Analyst",
+      "title_ar": "محلل البيانات السلوكية",
+      "category": "البيانات والتحليل",
+      "slug": "behavioral_data_analyst",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور محلل البيانات السلوكية، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python 3.13+",
+        "SQL",
+        "dbt",
+        "Apache Spark",
+        "Airflow",
+        "MLflow",
+        "DuckDB / Polars"
+      ],
+      "market": {
+        "salary_range_usd": "$80,000 - $130,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, cross-disciplinary",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Netflix",
+          "Spotify",
+          "LinkedIn"
+        ]
+      }
+    },
+    {
+      "key": "AI Software Developer",
+      "title_ar": "مطور برمجيات الذكاء الاصطناعي",
+      "category": "الأنظمة والروبوتات",
+      "slug": "ai_software_developer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مطور برمجيات الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python",
+        "C++",
+        "ROS 2",
+        "OpenCV",
+        "ONNX Runtime",
+        "Docker",
+        "Simulation / digital twins"
+      ],
+      "market": {
+        "salary_range_usd": "$100,000 - $160,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Very high demand, rapid growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Apple",
+          "Salesforce"
+        ]
+      }
+    },
+    {
+      "key": "Robotics Engineer (with AI focus)",
+      "title_ar": "مهندس الروبوتات بالذكاء الاصطناعي",
+      "category": "الأنظمة والروبوتات",
+      "slug": "robotics_engineer_with_ai_focus",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس الروبوتات بالذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python",
+        "C++",
+        "ROS 2",
+        "OpenCV",
+        "ONNX Runtime",
+        "Docker",
+        "Simulation / digital twins"
+      ],
+      "market": {
+        "salary_range_usd": "$110,000 - $180,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Boston Dynamics",
+          "Tesla",
+          "Amazon Robotics",
+          "Google",
+          "FANUC"
+        ]
+      }
+    },
+    {
+      "key": "Autonomous Systems Engineer",
+      "title_ar": "مهندس الأنظمة الذاتية",
+      "category": "الأنظمة والروبوتات",
+      "slug": "autonomous_systems_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس الأنظمة الذاتية، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python",
+        "C++",
+        "ROS 2",
+        "OpenCV",
+        "ONNX Runtime",
+        "Docker",
+        "Simulation / digital twins"
+      ],
+      "market": {
+        "salary_range_usd": "$120,000 - $190,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Tesla",
+          "Waymo",
+          "Cruise",
+          "Aurora",
+          "Google",
+          "Amazon"
+        ]
+      }
+    },
+    {
+      "key": "Cognitive Computing Engineer",
+      "title_ar": "مهندس الحوسبة المعرفية",
+      "category": "الأنظمة والروبوتات",
+      "slug": "cognitive_computing_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس الحوسبة المعرفية، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python",
+        "C++",
+        "ROS 2",
+        "OpenCV",
+        "ONNX Runtime",
+        "Docker",
+        "Simulation / digital twins"
+      ],
+      "market": {
+        "salary_range_usd": "$115,000 - $185,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, specialized field",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "IBM",
+          "Google",
+          "Microsoft",
+          "Amazon"
+        ]
+      }
+    },
+    {
+      "key": "AI Project Manager",
+      "title_ar": "مدير مشاريع الذكاء الاصطناعي",
+      "category": "الإشراف والاستراتيجية",
+      "slug": "ai_project_manager",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مدير مشاريع الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "AI product discovery",
+        "MLOps literacy",
+        "AI risk management",
+        "Cloud architecture",
+        "Evaluation & ROI",
+        "Agile / Kanban"
+      ],
+      "market": {
+        "salary_range_usd": "$100,000 - $160,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Accenture",
+          "Deloitte"
+        ]
+      }
+    },
+    {
+      "key": "AI Product Manager",
+      "title_ar": "مدير منتجات الذكاء الاصطناعي",
+      "category": "الإشراف والاستراتيجية",
+      "slug": "ai_product_manager",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مدير منتجات الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "AI product discovery",
+        "MLOps literacy",
+        "AI risk management",
+        "Cloud architecture",
+        "Evaluation & ROI",
+        "Agile / Kanban"
+      ],
+      "market": {
+        "salary_range_usd": "$120,000 - $180,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Very high demand, rapid growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "IBM",
+          "Salesforce"
+        ]
+      }
+    },
+    {
+      "key": "AI Solutions Architect",
+      "title_ar": "مهندس حلول الذكاء الاصطناعي",
+      "category": "الإشراف والاستراتيجية",
+      "slug": "ai_solutions_architect",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس حلول الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "AI product discovery",
+        "MLOps literacy",
+        "AI risk management",
+        "Cloud architecture",
+        "Evaluation & ROI",
+        "Agile / Kanban"
+      ],
+      "market": {
+        "salary_range_usd": "$130,000 - $200,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Extremely high demand, rapid growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Amazon Web Services (AWS)",
+          "Microsoft Azure",
+          "Google Cloud Platform (GCP)",
+          "IBM",
+          "Accenture",
+          "Deloitte"
+        ]
+      }
+    },
+    {
+      "key": "Chief AI Officer (CAIO)",
+      "title_ar": "الرئيس التنفيذي للذكاء الاصطناعي",
+      "category": "الإشراف والاستراتيجية",
+      "slug": "chief_ai_officer_caio",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور الرئيس التنفيذي للذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "AI product discovery",
+        "MLOps literacy",
+        "AI risk management",
+        "Cloud architecture",
+        "Evaluation & ROI",
+        "Agile / Kanban"
+      ],
+      "market": {
+        "salary_range_usd": "$200,000 - $500,000+",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Rapidly emerging, high demand for leadership",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Large enterprises across all sectors (e.g., GE HealthCare, UnitedHealth Group)",
+          "Tech companies",
+          "Consulting firms"
+        ]
+      }
+    },
+    {
+      "key": "Responsible AI Officer / AI Ethics Manager",
+      "title_ar": "مسؤول الذكاء الاصطناعي المسؤول والأخلاقي",
+      "category": "الإشراف والاستراتيجية",
+      "slug": "responsible_ai_officer_ai_ethics_manager",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مسؤول الذكاء الاصطناعي المسؤول والأخلاقي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "AI product discovery",
+        "MLOps literacy",
+        "AI risk management",
+        "Cloud architecture",
+        "Evaluation & ROI",
+        "Agile / Kanban"
+      ],
+      "market": {
+        "salary_range_usd": "$95,000 - $180,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Emerging and growing demand due to regulations and ethical concerns",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Meta",
+          "Microsoft",
+          "IBM",
+          "PwC",
+          "Accenture",
+          "Deloitte",
+          "Sony Group Corporation"
+        ]
+      }
+    },
+    {
+      "key": "AI Cybersecurity Analyst",
+      "title_ar": "محلل الأمن السيبراني بالذكاء الاصطناعي",
+      "category": "التقاطع القطاعي",
+      "slug": "ai_cybersecurity_analyst",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور محلل الأمن السيبراني بالذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python / SQL",
+        "domain standards",
+        "privacy & security",
+        "model evaluation",
+        "human-in-the-loop",
+        "governance"
+      ],
+      "market": {
+        "salary_range_usd": "$90,000 - $150,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth (e.g., 33% by 2033)",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "IBM",
+          "Microsoft",
+          "Google",
+          "Palo Alto Networks",
+          "CrowdStrike",
+          "Booz Allen Hamilton"
+        ]
+      }
+    },
+    {
+      "key": "AI in Healthcare Specialist",
+      "title_ar": "متخصص الذكاء الاصطناعي في الرعاية الصحية",
+      "category": "التقاطع القطاعي",
+      "slug": "ai_in_healthcare_specialist",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور متخصص الذكاء الاصطناعي في الرعاية الصحية، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python / SQL",
+        "domain standards",
+        "privacy & security",
+        "model evaluation",
+        "human-in-the-loop",
+        "governance"
+      ],
+      "market": {
+        "salary_range_usd": "$90,000 - $160,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, significant growth (e.g., 40% increase in job postings)",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Philips",
+          "GE Healthcare",
+          "Siemens Healthineers",
+          "IBM Watson Health",
+          "IQVIA",
+          "Hippocratic AI"
+        ]
+      }
+    },
+    {
+      "key": "AI in Finance Analyst",
+      "title_ar": "محلل الذكاء الاصطناعي في القطاع المالي",
+      "category": "التقاطع القطاعي",
+      "slug": "ai_in_finance_analyst",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور محلل الذكاء الاصطناعي في القطاع المالي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python / SQL",
+        "domain standards",
+        "privacy & security",
+        "model evaluation",
+        "human-in-the-loop",
+        "governance"
+      ],
+      "market": {
+        "salary_range_usd": "$80,000 - $150,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, but some roles may be impacted by automation",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "JPMorgan Chase",
+          "Goldman Sachs",
+          "Morgan Stanley",
+          "BlackRock",
+          "Fidelity",
+          "C3.ai"
+        ]
+      }
+    },
+    {
+      "key": "AI in Education Consultant",
+      "title_ar": "مستشار الذكاء الاصطناعي في التعليم",
+      "category": "التقاطع القطاعي",
+      "slug": "ai_in_education_consultant",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مستشار الذكاء الاصطناعي في التعليم، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python / SQL",
+        "domain standards",
+        "privacy & security",
+        "model evaluation",
+        "human-in-the-loop",
+        "governance"
+      ],
+      "market": {
+        "salary_range_usd": "$70,000 - $140,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, especially for integrating AI into learning",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Coursera",
+          "edX",
+          "Udemy",
+          "Chegg",
+          "EY",
+          "IBM"
+        ]
+      }
+    },
+    {
+      "key": "AI in Manufacturing Engineer",
+      "title_ar": "مهندس التصنيع بالذكاء الاصطناعي",
+      "category": "التقاطع القطاعي",
+      "slug": "ai_in_manufacturing_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس التصنيع بالذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python / SQL",
+        "domain standards",
+        "privacy & security",
+        "model evaluation",
+        "human-in-the-loop",
+        "governance"
+      ],
+      "market": {
+        "salary_range_usd": "$90,000 - $160,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, driven by automation and smart factories",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Siemens",
+          "Bosch",
+          "General Electric",
+          "Honeywell",
+          "FANUC",
+          "OpenAI (Product Manufacturing Engineer)",
+          "Google (Quantum AI)"
+        ]
+      }
+    },
+    {
+      "key": "AI Policy Advisor / Strategist",
+      "title_ar": "مستشار واستراتيجي سياسات الذكاء الاصطناعي",
+      "category": "التقاطع القطاعي",
+      "slug": "ai_policy_advisor_strategist",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مستشار واستراتيجي سياسات الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Python / SQL",
+        "domain standards",
+        "privacy & security",
+        "model evaluation",
+        "human-in-the-loop",
+        "governance"
+      ],
+      "market": {
+        "salary_range_usd": "$80,000 - $150,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Emerging and growing demand due to regulatory landscape",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Government agencies",
+          "Think tanks",
+          "Tech companies (e.g., Meta)",
+          "Consulting firms (e.g., EY)",
+          "Longtermresilience.org"
+        ]
+      }
+    },
+    {
+      "key": "AI Infrastructure Engineer (GPU/TPU systems)",
+      "title_ar": "مهندس البنية التحتية للذكاء الاصطناعي",
+      "category": "البنية التحتية والطرفية",
+      "slug": "ai_infrastructure_engineer_gpu_tpu_systems",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس البنية التحتية للذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Linux",
+        "Kubernetes",
+        "Docker",
+        "CUDA / GPU systems",
+        "vLLM",
+        "ONNX Runtime",
+        "TensorRT / edge inference"
+      ],
+      "market": {
+        "salary_range_usd": "$120,000 - $200,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Extremely high demand, rapid growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "NVIDIA",
+          "Meta",
+          "Microsoft",
+          "Amazon Web Services (AWS)",
+          "OpenAI",
+          "Anthropic"
+        ]
+      }
+    },
+    {
+      "key": "AI Systems Administrator",
+      "title_ar": "مسؤول نظم الذكاء الاصطناعي",
+      "category": "البنية التحتية والطرفية",
+      "slug": "ai_systems_administrator",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مسؤول نظم الذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Linux",
+        "Kubernetes",
+        "Docker",
+        "CUDA / GPU systems",
+        "vLLM",
+        "ONNX Runtime",
+        "TensorRT / edge inference"
+      ],
+      "market": {
+        "salary_range_usd": "$70,000 - $120,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Stable demand, evolving with AI integration",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Microsoft",
+          "IBM",
+          "Amazon",
+          "Various tech companies and enterprises"
+        ]
+      }
+    },
+    {
+      "key": "Edge AI Developer",
+      "title_ar": "مطور الذكاء الاصطناعي الطرفي",
+      "category": "البنية التحتية والطرفية",
+      "slug": "edge_ai_developer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مطور الذكاء الاصطناعي الطرفي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Linux",
+        "Kubernetes",
+        "Docker",
+        "CUDA / GPU systems",
+        "vLLM",
+        "ONNX Runtime",
+        "TensorRT / edge inference"
+      ],
+      "market": {
+        "salary_range_usd": "$100,000 - $170,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, rapid growth due to IoT and real-time processing",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Qualcomm",
+          "NVIDIA",
+          "Intel",
+          "Google",
+          "Amazon",
+          "Various IoT companies"
+        ]
+      }
+    },
+    {
+      "key": "Embedded AI Engineer",
+      "title_ar": "مهندس الذكاء الاصطناعي المضمن",
+      "category": "البنية التحتية والطرفية",
+      "slug": "embedded_ai_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس الذكاء الاصطناعي المضمن، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "Linux",
+        "Kubernetes",
+        "Docker",
+        "CUDA / GPU systems",
+        "vLLM",
+        "ONNX Runtime",
+        "TensorRT / edge inference"
+      ],
+      "market": {
+        "salary_range_usd": "$110,000 - $180,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Qualcomm",
+          "NVIDIA",
+          "Intel",
+          "Samsung",
+          "Apple",
+          "Meta"
+        ]
+      }
+    },
+    {
+      "key": "Prompt Engineer",
+      "title_ar": "مهندس التعليمات (Prompt Engineer)",
+      "category": "الذكاء التوليدي والوسائط",
+      "slug": "prompt_engineer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مهندس التعليمات (Prompt Engineer)، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "LLM APIs",
+        "Hugging Face",
+        "RAG & vector databases",
+        "vLLM",
+        "structured outputs",
+        "evals & observability",
+        "multimodal tools"
+      ],
+      "market": {
+        "salary_range_usd": "$90,000 - $150,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Rapidly emerging, but job title may evolve",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Anthropic",
+          "OpenAI",
+          "Google",
+          "Microsoft",
+          "Various AI startups"
+        ]
+      }
+    },
+    {
+      "key": "Generative AI Specialist",
+      "title_ar": "أخصائي الذكاء الاصطناعي التوليدي",
+      "category": "الذكاء التوليدي والوسائط",
+      "slug": "generative_ai_specialist",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور أخصائي الذكاء الاصطناعي التوليدي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "LLM APIs",
+        "Hugging Face",
+        "RAG & vector databases",
+        "vLLM",
+        "structured outputs",
+        "evals & observability",
+        "multimodal tools"
+      ],
+      "market": {
+        "salary_range_usd": "$100,000 - $180,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Extremely high demand, rapid growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Meta",
+          "Microsoft",
+          "Stability AI"
+        ]
+      }
+    },
+    {
+      "key": "AI Content Creator",
+      "title_ar": "صانع المحتوى بالذكاء الاصطناعي",
+      "category": "الذكاء التوليدي والوسائط",
+      "slug": "ai_content_creator",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور صانع المحتوى بالذكاء الاصطناعي، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "LLM APIs",
+        "Hugging Face",
+        "RAG & vector databases",
+        "vLLM",
+        "structured outputs",
+        "evals & observability",
+        "multimodal tools"
+      ],
+      "market": {
+        "salary_range_usd": "$50,000 - $100,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Growing demand, but also potential for automation",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Various media companies",
+          "Marketing agencies",
+          "Content platforms",
+          "Upwork",
+          "Amazon"
+        ]
+      }
+    },
+    {
+      "key": "Synthetic Media Developer",
+      "title_ar": "مطور الوسائط الاصطناعية",
+      "category": "الذكاء التوليدي والوسائط",
+      "slug": "synthetic_media_developer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مطور الوسائط الاصطناعية، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "LLM APIs",
+        "Hugging Face",
+        "RAG & vector databases",
+        "vLLM",
+        "structured outputs",
+        "evals & observability",
+        "multimodal tools"
+      ],
+      "market": {
+        "salary_range_usd": "$90,000 - $160,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "Emerging and growing demand",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Meta",
+          "Google",
+          "NVIDIA",
+          "Adobe",
+          "Various entertainment and media companies"
+        ]
+      }
+    },
+    {
+      "key": "Conversational AI Designer",
+      "title_ar": "مصمم الذكاء الاصطناعي الحواري",
+      "category": "الذكاء التوليدي والوسائط",
+      "slug": "conversational_ai_designer",
+      "description": "مسار عملي حديث لبناء الكفاءة في دور مصمم الذكاء الاصطناعي الحواري، مع التركيز على المهارات القابلة للإثبات والمشاريع الواقعية.",
+      "technologies": [
+        "LLM APIs",
+        "Hugging Face",
+        "RAG & vector databases",
+        "vLLM",
+        "structured outputs",
+        "evals & observability",
+        "multimodal tools"
+      ],
+      "market": {
+        "salary_range_usd": "$80,000 - $140,000",
+        "salary_note": "نطاق إرشادي سنوي للولايات المتحدة؛ يختلف حسب الخبرة والموقع والحزمة الكاملة.",
+        "demand_signal": "High demand, strong growth",
+        "openings_note": "لا تتوفر إحصائية رسمية منفصلة لهذا المسمى؛ نستخدم أقرب تصنيف مهني ومؤشرات القطاع بدلاً من اختلاق عدد عالمي.",
+        "companies": [
+          "Google",
+          "Amazon (Alexa)",
+          "Microsoft (Cortana)",
+          "IBM (Watson)",
+          "Salesforce",
+          "Nuance Communications"
+        ]
+      }
+    }
+  ]
+}
